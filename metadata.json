@@ -1,0 +1,5 @@
+{
+  "name": "Remédio Fácil",
+  "description": "Gerenciador de medicamentos simples e intuitivo para todas as idades.",
+  "requestFramePermissions": ["camera", "microphone", "notification"]
+}
